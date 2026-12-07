@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chitkara Campus Daily - Responsive News Portal</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { font-size: 16px; }
+    body { font-family: Georgia, serif; background: #f4f6f9; color: #1e293b; }
+    header { background: #0f172a; color: #fff; padding: 2.5vh 4vw; display: flex; justify-content: space-between; align-items: center; }
+    nav { background: #1e3a8a; padding: 1.2vh 4vw; display: flex; gap: 2rem; font-family: Arial, sans-serif; }
+    nav a { color: #e2e8f0; text-decoration: none; font-size: 0.95rem; font-weight: 600; }
+    .hero { width: 92vw; max-width: 960px; margin: 2.5vh auto; background: linear-gradient(135deg, #1d4ed8, #0f172a); color: #fff; padding: 3rem 2.5rem; border-radius: 12px; }
+    .grid { width: 92vw; max-width: 960px; margin: 2rem auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+    .card { background: #fff; border-radius: 10px; padding: 1.2rem; box-shadow: 0 2px 10px rgba(0,0,0,0.06); }
+    footer { background: #0f172a; color: #cbd5e1; text-align: center; padding: 1.5rem; font-family: Arial, sans-serif; font-size: 0.9rem; }
+    /* Tablet Breakpoint */
+    @media (max-width: 992px) {
+      .grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    /* Mobile Breakpoint */
+    @media (max-width: 600px) {
+      html { font-size: 14px; }
+      header, nav { flex-direction: column; gap: 0.75rem; text-align: center; }
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div><h1>CHITKARA CAMPUS DAILY</h1><span>Responsive News Portal | 4 Nov 2026</span></div>
+    <span>BE CSE • Group 11</span>
+  </header>
+  <nav>
+    <a href="#">Top Stories</a><a href="#">Technology</a><a href="#">Campus Life</a><a href="#">Sports</a><a href="#">Placements</a>
+  </nav>
+  <section class="hero">
+    <h2>Chitkara University Launches Next-Gen AI &amp; Web Engineering Lab</h2>
+    <p>Students gain hands-on access to responsive web design studios and cloud deployment sandboxes.</p>
+  </section>
+  <section class="grid">
+    <article class="card"><h3>HTML5 &amp; Responsive Standards</h3><p>Viewport units (vw, vh) and media queries adapt layouts across phones, tablets, and desktops.</p></article>
+    <article class="card"><h3>Annual Tech Hackathon 2026</h3><p>Over 450 engineering students showcased accessible, mobile-first web applications.</p></article>
+    <article class="card"><h3>Inter-Department Badminton Finals</h3><p>CSE teams clinched top honors at the Explotorium sports complex.</p></article>
+  </section>
+  <footer>Chitkara Campus Daily | Editor: Shivam Garg (2610990314) | shivam0314.becse26@chitkara.edu.in</footer>
+</body>
+</html>

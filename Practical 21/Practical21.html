@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Annual Tech Fest 2026 - Optimized</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 100%; height: 100%; font-family: Arial, sans-serif; background: #f4f6f9; color: #1e293b; }
+    body { display: flex; flex-direction: column; min-height: 100vh; }
+    header { width: 100%; background: #123b63; color: #fff; text-align: center; padding: 14px 20px; }
+    header h1 { font-size: clamp(1.3rem, 2.4vw, 2rem); }
+    header p { color: #cbd5e1; margin-top: 4px; font-size: 0.92rem; }
+    main { flex: 1; width: 100%; padding: 16px 20px; display: grid; grid-template-columns: 1.25fr 1fr; gap: 18px; align-items: stretch; }
+    .panel { background: #fff; padding: 16px; border-radius: 10px; border: 1px solid #dee2e6; display: flex; flex-direction: column; justify-content: center; min-width: 0; }
+    .panel h2 { color: #123b63; font-size: 1.05rem; margin-bottom: 8px; }
+    .panel p { font-size: 0.88rem; color: #475569; margin-bottom: 10px; }
+    .banner { width: 100%; height: auto; max-height: 68vh; object-fit: contain; border-radius: 8px; display: block; }
+    .right-col { display: flex; flex-direction: column; gap: 16px; }
+    .right-col .panel { flex: 1; }
+    audio { width: 100%; }
+    video { width: 100%; height: auto; max-height: 36vh; object-fit: contain; background: #000; border-radius: 8px; display: block; }
+    footer { width: 100%; background: #0f172a; color: #cbd5e1; text-align: center; padding: 12px 20px; font-size: 0.88rem; }
+    @media (max-width: 768px) { main { grid-template-columns: 1fr; } .banner { max-height: none; } video { max-height: 260px; } }
+  </style>
+</head>
+<body>
+  <header><h1>Annual Tech Fest 2026 — Chitkara University</h1><p>Cross-Browser Tested &amp; Resource Optimized Event Webpage</p></header>
+  <main>
+    <section class="panel"><h2>Event Banner (Lazy-Loaded Responsive Image)</h2><picture><img class="banner" src="https://www.chitkara.edu.in/wp-content/uploads/2025/01/cse-desk-2.jpg" alt="Chitkara CSE Tech Fest Banner" loading="lazy"></picture></section>
+    <div class="right-col">
+      <section class="panel"><h2>Event Theme Audio (preload="metadata")</h2><p>Loads audio metadata first to save bandwidth and speed up initial render.</p><audio controls preload="metadata"><source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg"></audio></section>
+      <section class="panel"><h2>Event Highlights Video (Optimized)</h2><p>Uses a lightweight poster preview and metadata preloading.</p><video controls preload="metadata" poster="https://www.w3schools.com/html/pic_trulli.jpg"><source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4"></video></section>
+    </div>
+  </main>
+  <footer>Optimized Event Portal | events.shivam@chitkara.edu.in | +91 81460 60693</footer>
+</body>
+</html>

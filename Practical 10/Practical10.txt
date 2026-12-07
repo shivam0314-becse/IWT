@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 10: Accessible College Student Portal
+
+AIM
+Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the web page usable by a wider range of users.
+
+DESCRIPTION
+An accessibility-enhanced College Student Portal implementing semantic landmarks (<header>, <nav>, <main>, <section>), a Skip to Main Content link, alt text, ARIA labels, aria-live status regions, table captions/scopes, and labeled form controls.
+
+SOURCE FILE
+Practical10.html

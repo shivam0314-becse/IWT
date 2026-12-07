@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Student Profile</title>
+<style>
+/* ELEMENT SELECTOR */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf0f5;
+    color: #263445;
+    margin: 0;
+}
+h2 {
+    color: #123b63;
+}
+p {
+    font-size: 15px;
+    line-height: 1.5;
+}
+/* CLASS SELECTOR */
+.container {
+    background-color: white;
+    padding: 18px;
+}
+.header {
+    background-color: #123b63;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+.section {
+    background-color: #f1f6fa;
+    border: 1px solid #b7c9d8;
+    padding: 12px;
+    margin-bottom: 12px;
+}
+.highlight {
+    color: #087e8b;
+    font-weight: bold;
+}
+/* ID SELECTOR */
+#name {
+    color: #d17b00;
+    font-size: 25px;
+    font-weight: bold;
+}
+#footer {
+    background-color: #123b63;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+/* ATTRIBUTE SELECTOR */
+a[target="_blank"] {
+    color: #087e8b;
+    font-weight: bold;
+}
+/* COMBINED SELECTOR */
+.section h2 {
+    border-bottom: 2px solid #168aad;
+    padding-bottom: 6px;
+}
+/* SPECIFICITY */
+p {
+    color: black;
+}
+.highlight {
+    color: green;
+}
+#special {
+    color: red;
+}
+/* INHERITANCE */
+.profile-info {
+    color: #34495e;
+    font-family: Arial, sans-serif;
+}
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th {
+    background-color: #123b63;
+    color: white;
+}
+th, td {
+    border: 1px solid #b7c9d8;
+    padding: 9px;
+    text-align: left;
+    font-size: 14px;
+}
+ul {
+    line-height: 1.8;
+    font-size: 15px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<!-- STUDENT PROFILE HEADER -->
+<div class="header">
+    <h1>MY STUDENT PROFILE</h1>
+    <p style="color:white;">
+        Department of Computer Science and Engineering
+    </p>
+    <p style="color:white;">Academic Session 2026-2027</p>
+</div>
+<!-- PERSONAL INFORMATION -->
+<div class="section">
+    <h2>1. Personal Information</h2>
+    <img src="Shivam.jpeg" height="110px" width="150px" align="right">
+
+    <p id="name">Shivam Garg</p>
+    <p class="highlight">
+        B.Tech - Computer Science and Engineering
+    </p>
+    <table>
+        <tr>
+            <th>Details</th>
+            <th>Information</th>
+        </tr>
+        <tr>
+            <td>Roll Number</td>
+            <td>2610990314</td>
+        </tr>
+      
+  <tr>
+            <td>Department</td>
+            <td>Computer Science</td>
+        </tr>
+        <tr>
+            <td>Semester</td>
+            <td>First Semester</td>
+        </tr>
+        <tr>
+            <td>Academic Year</td>
+            <td>2026-2027</td>
+        </tr>
+    </table>
+</div>
+<!-- ABOUT ME -->
+<div class="section">
+    <h2>2. About Me and My Educational Interest</h2>
+    <p>
+        Hello! I am a first-semester B.Tech student
+        studying Computer Science and Engineering.
+        I am interested in computers, programming and
+        learning new technologies.
+    </p>
+    <p>
+ As an engineering student, I am interested in
+        programming languages, web development, computer
+        fundamentals, and emerging technologies. I want to
+        understand how websites and applications are created.
+        I am continuously learning HTML and programming
+        concepts to build a strong foundation for my future.
+        I believe that regular practice and curiosity are
+        important for becoming a skilled engineer.
+    </p>
+</div>
+<!-- EDUCATION -->
+<div class="section">
+    <h2>3. Educational Details</h2>
+    <table>
+        <tr>
+            <th>Subject</th>
+            <th>Area of Study</th>
+        </tr>
+        <tr>
+            <td>FoCS</td>
+      
+      <td>Computer Fundamentals</td>
+        </tr>
+        <tr>
+            <td>SPC</td>
+            <td>C Programming</td>
+        </tr>
+        <tr>
+            <td>Engineering Mathematics</td>
+            <td>Mathematical Concepts</td>
+        </tr>
+        <tr>
+            <td>Web Development</td>
+            <td>HTML and CSS</td>
+        </tr>
+    </table>
+</div>
+<!-- SKILLS AND HOBBIES -->
+<div class="section">
+    <h2>4. Skills and Hobbies</h2>
+    <table>
+        <tr>
+            <th>Technical Skills</th>
+            <th>Hobbies and Interests</th>
+        </tr>
+        <tr>
+            <td>Structured Programming</td>
+            <td>Playing Games: Badminton</td>
+        </tr>
+        <tr>
+            <td>HTML and CSS</td>
+            <td>Learning Technology: Python</td>
+        </tr>
+        <tr>
+            <td>Computer Basics</td>
+            <td>Exploring Computers Languages</td>
+        </tr>
+        <tr>
+            <td>Problem Solving</td>
+            <td>Watching Educational Videos</td>
+        </tr>
+    </table>
+</div>
+<!-- CAREER OBJECTIVE -->
+<div class="section">
+  
+  <h2>5. My Goal In Life</h2>
+    <p class="highlight">
+         My goal is to become a <strong>successful engineer</strong>
+        and improve my technical skills.</p><p>I want to gain practical
+        knowledge, develop useful projects, and become capable
+        of solving real-world problems through technology.
+        Along with professional success, I also want <mark>to become
+        a responsible person</mark> and make my parents feel proud
+        through my hard work, dedication, and achievements.I want to improve my programming knowledge,
+        learn modern technologies and gain practical
+        experience through different projects.
+    </p>
+</div>
+<!-- CSS DEMONSTRATION THROUGH PROFILE -->
+<div class="section">
+    <h2>6. CSS Demonstration in This Profile</h2>
+    <p>
+        <b>Element Selector:</b> Used to style all headings
+        and paragraphs.
+    </p>
+    <p class="highlight">
+        <b>Class Selector:</b> Used to highlight important
+        student information.
+    </p>
+    <p id="special">
+        <b>ID Selector:</b> Used to apply a unique style
+        to a particular paragraph.
+    </p>
+    <p>
+        <b>Attribute Selector:</b> Used to style links
+        having the target="_blank" attribute.
+        <a href="https://www.wikipedia.org" target="_blank">
+            Visit Website
+        </a>
+    </p>
+    <p>
+        <b>Combined Selector:</b> The .section h2 selector
+        styles headings inside profile sections.
+    </p>
+    <div class="profile-info">
+        <p>
+            <b>Inheritance:</b> This paragraph inherits
+            the font family and text color from its
+        
+    parent element.
+        </p>
+    </div>
+    <p>
+        <b>Specificity:</b> ID selectors have higher
+        specificity than class and element selectors.
+    </p>
+</div>
+<!-- FOOTER -->
+<div id="footer">
+    <p style="color:white;">
+        MY STUDENT PROFILE | HTML5 AND CSS3
+    </p>
+    <p style="color: white;">
+        &copy; 2026 Chitkara University. All Rights Reserved.
+    </p>
+</div>
+</div>
+</body>
+</html>

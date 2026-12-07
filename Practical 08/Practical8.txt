@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 8: SEO-Friendly Online Course Webpage
+
+AIM
+Prepare an online course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+DESCRIPTION
+An Online Course Portal webpage for Chitkara University implementing SEO meta tags (description, keywords, author, robots, viewport), a favicon link, semantic HTML5 sections, course schedule table, and external resources.
+
+SOURCE FILE
+Practical8.html

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Student Portal</title>
+</head>
+
+<body bgcolor="pink">
+
+<table width="100%" border="1"
+       cellpadding="6" cellspacing="0">
+
+    <!-- COLLEGE HEADER -->
+    <tr height="85">
+        <td colspan="6" align="center" valign="middle">
+            <h1>COLLEGE STUDENT PORTAL</h1>
+            <p><b>Student Academic Information System</b></p>
+        </td>
+    </tr>
+
+    <!-- NAVIGATION MENU -->
+    <tr height="40">
+        <td colspan="6" align="center" valign="middle">
+            <b>MENU:</b>
+            <a href="#home">Home</a> |
+            <a href="#courses">Courses</a> |
+            <a href="#notices">Notices</a> |
+            <a href="#feedback">Feedback</a> |
+            <a href="#contact">Contact</a>
+        </td>
+    </tr>
+
+    <!-- STUDENT DASHBOARD -->
+    <tr height="105">
+        <td colspan="6" valign="middle" id="home">
+
+
+            <img src="https://www.chitkara.edu.in/wp-content/uploads/2025/01/cse-desk-2.jpg" width="150" height="150" align="right">
+            <h2>Student Dashboard</h2>
+            <p>Welcome, Student! Access your academic information and college updates here.</p>
+            <p><b>Academic Year:</b> 2026-2027
+               &nbsp;&nbsp; <b>Semester:</b> First
+               &nbsp;&nbsp; <b>Status:</b> Active</p>
+
+            <button type="button"
+                onclick="document.getElementById('dashboardMsg').textContent='Welcome to your student dashboard!'">
+                View Dashboard
+            </button>
+
+            <span id="dashboardMsg" role="status" aria-live="polite">
+                Dashboard ready.
+            </span>
+        </td>
+    </tr>
+
+    <!-- COURSE DETAILS -->
+    <tr height="35">
+        <td colspan="6" align="center" valign="middle" id="courses">
+            <h2>COURSE DETAILS</h2>
+        </td>
+    </tr>
+
+    <!-- COURSE TABLE HEADER -->
+    <tr height="35">
+        <th>S.No.</th>
+        <th>Course Code</th>
+        <th>Course Name</th>
+        <th>Semester</th>
+        <th>Credits</th>
+        <th>Status</th>
+    </tr>
+
+    <!-- COURSE RECORDS -->
+    <tr height="40">
+        <td align="center">1</td>
+        <td>26CSE0105</td>
+        <td>Structured Programming Concepts</td>
+        <td align="center">1st</td>
+
+        <td align="center">4</td>
+        <td align="center">Ongoing</td>
+    </tr>
+
+    <tr height="40">
+        <td align="center">2</td>
+        <td>26CSE0107</td>
+        <td>Fundamentals of Computer Science</td>
+        <td align="center">1st</td>
+        <td align="center">4</td>
+        <td align="center">Ongoing</td>
+    </tr>
+
+    <tr height="40">
+        <td align="center">3</td>
+        <td>MAT101</td>
+        <td>Engineering Mathematics</td>
+        <td align="center">1st</td>
+        <td align="center">4</td>
+        <td align="center">Ongoing</td>
+    </tr>
+
+    <tr height="40">
+        <td align="center">4</td>
+        <td>RAI 01</td>
+        <td>Rudiments of AI</td>
+        <td align="center">1st</td>
+        <td align="center">2</td>
+        <td align="center">Ongoing</td>
+    </tr>
+
+      <!-- FEEDBACK FORM -->
+    <tr height="230">
+        <td colspan="3" valign="top" id="feedback">
+            <h2>Student Feedback Form</h2>
+
+            <form onsubmit="event.preventDefault();
+                document.getElementById('feedbackMsg').textContent='Thank you! Your feedback has been submitted in this demonstration.';
+                this.reset();">
+
+                <label for="studentName">Student Name:</label><br>
+                <input type="text" id="studentName"
+                      
+ name="studentName" required><br><br>
+
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email"
+                       name="email" required><br><br>
+
+                <label for="course">Course:</label>
+                <select id="course" name="course" required>
+                    <option value="">Select course</option>
+                    <option>Programming</option>
+                    <option>Computer Science</option>
+                    <option>Mathematics</option>
+                </select><br><br>
+
+                <label for="comments">Your Feedback:</label><br>
+                <textarea id="comments" name="comments"
+                          rows="2" cols="28" required></textarea><br><br>
+
+                <button type="submit">Submit Feedback</button>
+                <button type="reset">Clear Form</button>
+            </form>
+
+            <p id="feedbackMsg" role="status" aria-live="polite">
+                Feedback status: Waiting for submission.
+            </p>
+        </td>
+        <!-- CONTACT INFORMATION -->
+        <td colspan="3" valign="top" id="contact">
+            <h2>Contact Information</h2>
+            <p><b>Department:</b> College Administration</p>
+            <p><b>Email:</b> studentportal@example.com</p>
+            <p><b>Office:</b> Student Support Centre</p>
+
+            <h3>Student Support</h3>
+            <p>Contact the administration department for academic assistance.</p>
+            <button type="button"
+                onclick="document.getElementById('contactMsg').textContent='Please contact the college administration for assistance.'">
+                Contact Support
+            </button>
+            <p id="contactMsg" role="status" aria-live="polite"></p>
+        </td>    </tr>
+</table>
+</body></html>

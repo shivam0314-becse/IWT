@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 18: Web Page Layout Using Bootstrap 5 Grid & Utilities
+
+AIM
+Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+
+DESCRIPTION
+A responsive webpage built with Bootstrap 5 CDN demonstrating the 12-column grid system (col-lg-8, col-lg-4, col-md-4) and utility classes for spacing, colors, shadows, borders, badges, and flex alignment.
+
+SOURCE FILE
+Practical18.html

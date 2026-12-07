@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 12: Student Profile with CSS Selectors, Specificity & Inheritance
+
+AIM
+Create a Student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+
+DESCRIPTION
+A detailed Student Profile webpage for Shivam Garg demonstrating element, class, ID, attribute (a[target='_blank']), and combined (.section h2) selectors alongside CSS specificity precedence and font/color inheritance.
+
+SOURCE FILE
+Practical12.html

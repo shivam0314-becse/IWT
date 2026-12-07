@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 22: Static Website Deployment on GitHub Pages
+
+AIM
+Deploy a tested and optimized static website on GitHub Pages. Create and configure the repository, upload the required website files.
+
+DESCRIPTION
+A GitHub Pages deployment-ready static website (Chitkara IWT Static Website) displaying repository file structure, HTTPS deployment configuration, and branch setup for live hosting on GitHub Pages.
+
+SOURCE FILE
+Practical22.html

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Portal</title>
+</head>
+<body bgcolor="#EAF0F8">
+<table width="100%" height="1000" border="1"
+       cellpadding="3" cellspacing="0" bgcolor="white">
+    <!-- HEADER -->
+    <tr bgcolor="navy">
+        <td colspan="2" align="center">
+            <font color="white">
+                <h2>Chitkara University of Information and Technology</h2>
+                <b>ONLINE STUDENT REGISTRATION PORTAL</b><br>
+                <small>Academic Session 2026-2027 | Quality Education | Excellence</small>
+            </font>
+        </td>
+    </tr>
+    <!-- NAVIGATION -->
+    <tr bgcolor="#BBD7F5">
+        <td colspan="2" align="center">
+            <font size="2">
+                <a href="#home">HOME</a> |
+                <a href="#registration">REGISTRATION</a> |
+                <a href="#information">INFORMATION</a> |
+                <a href="#contact">CONTACT</a>
+            </font>
+        </td>
+    </tr>
+    <!-- INTRODUCTION -->
+    <tr>
+        <td colspan="2" align="center" id="home">
+            <b>WELCOME TO ONLINE ADMISSION</b><br>
+            <font size="2">
+                Register online by providing your personal details,
+
+                academic qualifications and course preferences.
+                Complete all mandatory fields before submitting the form.
+            </font>
+        </td>
+    </tr>
+    <!-- MAIN CONTENT -->
+    <tr>
+        <!-- LEFT COLUMN -->
+        <td width="62%" valign="top" id="registration">
+            <center>
+                <br>
+                <b>STUDENT REGISTRATION FORM</b>
+                <br>
+            </center>
+            <form action="#" method="post">
+<br>
+                <fieldset>
+                    <legend><b>PERSONAL INFORMATION</b></legend>
+                    <table width="100%" cellpadding="2">
+                        <tr>
+                            <td width="50%">
+                                <font size="2"><b>1. Full Name:</b></font><br>
+                                <input type="text" name="name"
+                                size="22" placeholder="Full Name" required>
+                            </td>
+                            <td>
+                                <font size="2"><b>2. Father's Name:</b></font><br>
+                                <input type="text" name="father"
+                                size="22" placeholder="Father's Name" required>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <font size="2"><b>3. Email Address:</b></font><br>
+                                <input type="email" name="email"
+                                size="22" placeholder="Email Address" required>
+                            </td>
+                            <td>
+                                <font size="2"><b>4. Mobile Number:</b></font><br>
+                                <input type="tel" name="phone"
+                                size="15" placeholder="10 Digit Number"
+                                pattern="[0-9]{10}" required>
+                            </td>
+                        </tr>
+
+                       <tr>
+                            <td>
+                                <font size="2"><b>5. Date of Birth:</b></font><br>
+                                <input type="date" name="dob" required>
+                            </td>
+                            <td>
+                                <font size="2"><b>6. Gender:</b></font><br>
+                                <font size="2">
+                                    <input type="radio" name="gender"
+                                    value="Male" required>Male
+                                    <input type="radio" name="gender"
+                                    value="Female">Female
+                                    <input type="radio" name="gender"
+                                    value="Other">Other
+                                </font>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">
+                                <font size="2"><b>7. Permanent Address:</b></font><br>
+                                <textarea name="address" rows="2"
+                                cols="55" placeholder="Enter complete address"
+                                required></textarea>
+                            </td>
+                        </tr>
+                    </table>
+                </fieldset>
+<br>
+                <fieldset>
+                    <legend><b>ACADEMIC INFORMATION</b></legend>
+                    <table width="100%" cellpadding="2">
+                        <tr>
+                            <td>
+                                <font size="2"><b>8. Select Course:</b></font><br>
+                                <select name="course" required>
+                                    <option value="">Select Course</option>
+                                    <option>B.Tech CSE</option>
+                                    <option>B.Tech IT</option>
+                                    <option>B.Tech Mechanical</option>
+                                    <option>B.Tech Civil</option>
+                                    <option>BBA</option>
+                                    <option>BCA</option>
+                                </select>
+                            </td>
+                           
+ <td>
+                                <font size="2"><b>9. Qualification:</b></font><br>
+                                <select name="qualification" required>
+                                    <option value="">Select Qualification</option>
+                                    <option>12th Science</option>
+                                    <option>12th Commerce</option>
+                                    <option>12th Arts</option>
+                                    <option>Diploma</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2">
+                                <font size="2"><b>10. Previous School/College:</b></font><br>
+                                <input type="text" name="school" size="48">
+                            </td>
+                        </tr>
+                    </table>
+                </fieldset>
+<br>
+                <fieldset>
+                    <legend><b>ACCOUNT INFORMATION</b></legend>
+                    <table width="100%" cellpadding="2">
+                        <tr>
+                            <td>
+                                <font size="2"><b>11. Username:</b></font><br>
+                                <input type="text" name="username"
+                                size="20" placeholder="Create Username" required>
+                            </td>
+                            <td>
+                                <font size="2"><b>12. Password:</b></font><br>
+                                <input type="password" name="password"
+                                size="20" placeholder="Create Password" required>
+                            </td>
+                        </tr>
+                    </table>
+                </fieldset>
+<br>
+                <fieldset>
+                    <legend><b>FACILITIES AND DECLARATION</b></legend>
+                    <font size="2">
+                        <b>13. Select Facilities:</b><br>
+                        <input type="checkbox" name="facility" value="Hostel">Hostel
+                        <input type="checkbox" name="facility" value="Transport">Transport
+                      
+  <input type="checkbox" name="facility" value="Library">Library
+                        <input type="checkbox" name="facility" value="Sports">Sports
+                        <br>
+                    </font>
+                </fieldset>
+                <br>
+                 <fieldset>
+                    <legend><b>PARENT / GUARDIAN DETAILS</b></legend>
+                    <b>1. Father's Name:</b>
+                    <input type="text" name="father_occupation"><br>
+                    <b>2. Mother's Name:</b>
+                    <input type="text" name="mother_name"><br>
+                    <input type="checkbox" name="declaration"
+                        value="Accepted" required>
+                        I confirm that all information is correct.
+                </fieldset>
+                <table width="100%" bgcolor="#BBD7F5"
+                       border="1" cellpadding="5">
+                    <tr>
+                        <td align="center">
+                            <input type="submit" value="SUBMIT REGISTRATION">
+                            <input type="reset" value="RESET FORM">
+                        </td>
+                    </tr>
+                </table>
+            </form>
+        </td>
+        <!-- RIGHT COLUMN -->
+        <td width="38%" valign="top" id="information">
+<br>
+            <fieldset>
+                <legend><b>ADMISSION INFORMATION</b></legend>
+                <font size="2">
+                    <b>Registration:</b> Open<br><br>
+                    <b>Session:</b> 2026-2027<br><br>
+                    <b>Admission:</b> Undergraduate<br><br>
+                    <b>Mode:</b> Online Application<br><br>
+                    <b>Courses:</b> Engineering and Management
+                </font>
+            </fieldset>
+<br>
+            <fieldset>
+                <legend><b>IMPORTANT INSTRUCTIONS</b></legend>
+                <font size="2">
+                    
+<ol>
+                        <li>Enter your correct name.</li>
+                        <li>Provide a valid email.</li>
+                        <li>Enter an active phone number.</li>
+                        <li>Select your preferred course.</li>
+                        <li>Complete all required fields.</li>
+                        <li>Verify details before submission.</li>
+                    </ol>
+                </font>
+            </fieldset>
+<br>
+            <fieldset>
+                <legend><b>DOCUMENTS REQUIRED</b></legend>
+                <font size="2">
+                    <ul>
+                        <li>10th Marksheet</li>
+                        <li>12th Marksheet</li>
+                        <li>Passport Size Photograph</li>
+                        <li>Identity Proof</li>
+                        <li>Transfer Certificate</li>
+                    </ul>
+                </font>
+            </fieldset>
+<br>
+            <fieldset>
+                <legend><b>COLLEGE FACILITIES</b></legend>
+                <font size="2">
+                    <ul>
+                        <li>Experienced Faculty</li>
+                        <li>Modern Laboratories</li>
+                        <li>Sports Facilities</li> 
+                    </ul>
+                </font>
+            </fieldset>
+<br>
+            <fieldset>
+                <legend><b>IMPORTANT NOTICE</b></legend>
+                <font size="2">
+                    Students must provide correct personal
+                    and academic details. Incomplete applications
+                    may not be considered for admission.
+                </font>
+            </fieldset>
+        </td>
+  
+  </tr>
+    <!-- FOOTER -->
+    <tr bgcolor="navy">
+        <td colspan="2" align="center">
+            <font color="white" size="2">
+                <b>Chitkara University of Information And Technology</b><br>
+                Quality Education for a Better Future<br>
+                shivam0314.becse26@chitkara.edu.in |
+                +91 81460 60693<br>
+                &copy; 2026 Chitkara University. All Rights Reserved.
+            </font>
+        </td>
+    </tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 19: Student Portal Using Bootstrap 5 Components
+
+AIM
+Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+DESCRIPTION
+A Chitkara Student Portal interface built with Bootstrap 5 featuring a responsive collapsible Navbar, KPI summary cards, an enrolled subjects table, and a styled Student Helpdesk Form.
+
+SOURCE FILE
+Practical19.html

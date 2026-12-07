@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 23: Maintained & Audited College Portal (v2.1)
+
+AIM
+Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+DESCRIPTION
+A maintained version (v2.1) of the deployed Chitkara CSE Portal featuring updated 2026-27 notices, fixed broken links (200 OK), W3C HTML5/CSS3 validation, WCAG AA accessibility enhancements, and a maintenance checklist.
+
+SOURCE FILE
+Practical23.html

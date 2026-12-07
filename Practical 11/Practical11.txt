@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 11: Styling Webpage with Inline, Internal & External CSS
+
+AIM
+Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+DESCRIPTION
+A College Student Portal webpage styled using all three CSS methods—inline styles, internal <style> rules (element, class, ID, group, descendant, pseudo-class selectors), and an external stylesheet (11.css)—demonstrating colors, units, and typography.
+
+SOURCE FILE
+Practical11.html, 11.css

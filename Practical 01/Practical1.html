@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical 1 - Client-Server Architecture &amp; HTTP</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #f4f7fb; color: #1e293b; margin: 0; padding: 24px; line-height: 1.65; }
+    main { max-width: 920px; margin: 0 auto; background: #ffffff; padding: 28px; border-radius: 10px; border: 1px solid #cbd5e1; }
+    h1 { color: #123b63; margin-top: 0; text-align: center; }
+    h2 { color: #1d4ed8; margin-top: 22px; font-size: 1.2rem; border-bottom: 1px solid #dbeafe; padding-bottom: 4px; }
+    .aim { background: #eff6ff; padding: 12px; border-left: 4px solid #2563eb; border-radius: 6px; }
+    footer { text-align: center; margin-top: 24px; color: #64748b; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Experiment 1: Client-Server Architecture &amp; HTTP Requests/Responses</h1>
+    <p class='aim'><strong>Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools</strong></p>
+    <p>In a client-server architecture, a "client", also known as a "host", is any computer or device that requests services or information from a server. This can range from laptops and smartphones to IoT devices. Conversely, a "server" is a remote computer designed to provide access to data, applications, and other services. These are often powerful machines, either physical or virtual, handling tasks like email, web hosting, and database management.</p>
+    <p>"Client-server architecture" itself is a computing model that divides tasks and workloads between these clients and servers, whether they reside on the same network or are linked remotely. It brings a higher processing level to empower workstations or workgroups, improve remote network management, and facilitate complex business operations.</p>
+    <p>Client-server architecture operates on a request-response cycle. It begins with a client device initiating a request for specific data or a service. This request is transmitted over a network, such as the internet or a local area network, to a designated server.</p>
+    <p>The server then receives and processes this request. This processing may involve accessing databases, running applications, or performing other necessary operations to fulfil the client's needs. Once completed, the response will be transferred in form of data packets.</p>
+    <p>The client then receives and interprets this response, presenting the information to the user. This continuous exchange of requests and responses forms the basis of client-server communication.</p>
+    <h2>Components of Client-Server Architecture</h2>
+    <p>The following components work together to enable communication, processing, and service delivery in a client-server system.</p>
+    <p>Client: A device or application that sends requests to the server and displays the received results to users.</p>
+    <p>Server: A central system that processes client requests, manages resources, and returns appropriate responses.</p>
+    <p>Network: Provides the communication channel between clients and servers, enabling reliable data transfer.</p>
+    <p>Middleware: Acts as a bridge between components by handling services such as authentication, messaging, and logging.</p>
+    <p>Database: Stores, organizes, and manages application data while ensuring security and consistency.</p>
+    <p>User Interface (UI): The front-end component through which users interact with the application and view results.</p>
+    <p>Application Logic: Contains the business rules and processing logic that handle requests and coordinate data flow between components.</p>
+    <h2>Importance in System Design</h2>
+    <p>Client-server architecture is critically important in system design for several reasons:</p>
+    <p>Centralized Management: Simplifies maintenance, monitoring, and security by managing resources from a single server.</p>
+    <p>Scalability: Supports growth by adding or upgrading servers without major changes to the system.</p>
+    <p>Resource Optimization: Efficiently distributes workload between clients (interaction) and servers (processing &amp; storage).</p>
+    <p>Reliability and Availability: Ensures continuous service using redundancy, backups, and load balancing.</p>
+    <p>Enhanced Security: Improves data protection through centralized control, encryption, and authentication.</p>
+    <h2>How Client-Server Architecture Works</h2>
+    <p>It all comes down to how clients and servers talk to each other.</p>
+    <p>Let's walk through it step by step.</p>
+    <p>The Client Initiates a Request: You (the client) perform an action like clicking a link, pressing "Send" on an email, or opening an app. That action triggers a request to a server.</p>
+    <p>The Request Travels Over the Network: This request usually in the form of an HTTP message is sent over the internet to a server's IP address. Think of it like mailing a letter to a specific address.</p>
+    <p>The Server Receives and Processes the Request: The server listens on a specific port and handles incoming requests. It processes the data, runs logic, queries a database if needed, and prepares a response.</p>
+    <p>The Server Sends Back a Response: Once processing is done, the server sends the result back. This could be:</p>
+    <p>A webpage</p>
+    <p>Search results</p>
+    <p>A confirmation message</p>
+    <p>JSON data for a mobile app</p>
+    <p>The Client Displays the Response: The client receives the response and renders it on screen. What you see in your browser or app is the result of this back-and-forth.</p>
+    <h2>Client-Server Architecture is of three types further :</h2>
+    <p>1-Tier Architecture (Monolithic Model)</p>
+    <p>In a 1-tier setup, the user interface, business logic, and database all reside on a single machine. There is no network communication required because the user interacts directly with the system locally.</p>
+    <p>2-Tier Architecture</p>
+    <p>A 2-tier architecture splits the application into a Client and a Server that communicate directly over a network using protocols like ODBC or JDBC. Typically, the client runs the user interface and application logic, while a dedicated database server handles data storage (though opinions on Stack Overflow note that some setups place both logic and data on the server) .</p>
+    <p>3-Tier Architecture</p>
+    <p>A 3-tier architecture introduces an Application Server (Middle Tier) between the client and the database. The client only handles the user interface, the middle tier processes all business rules, and the database server manages data storage. The client never talks directly to the database.</p>
+    <p>N-Tier Architecture</p>
+    <p>An N-tier architecture expands on the 3-tier model by splitting the middle and data layers into more than three distinct tiers across multiple servers. It often adds specialized layers such as API gateways, caching servers, authentication services, or microservices.</p>
+    <h2>Observing HTTP Requests and Responses in Browser Developer Tools</h2>
+    <p>1. Open this webpage in Google Chrome, Edge, or Firefox and press <strong>F12</strong> to open Browser Developer Tools.</p>
+    <p>2. Switch to the <strong>Network</strong> tab and reload the page (<strong>Ctrl + R</strong>).</p>
+    <p>3. Click any captured request to inspect the Request URL, HTTP Method (GET/POST), Status Code (e.g., 200 OK), Request Headers, and Response Headers.</p>
+  </main>
+  <footer>Shivam Garg (Roll No. 2610990314) | Internet &amp; Web Technologies (26CSE0106)</footer>
+</body>
+</html>

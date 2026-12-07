@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Student Portal</title>
+</head>
+<body bgcolor="pink">
+<table width="100%" border="1"
+       cellpadding="6" cellspacing="0">
+    <!-- COLLEGE HEADER -->
+    <tr height="85">
+        <td colspan="6" align="center" valign="middle">
+            <header>
+                <h1>COLLEGE STUDENT PORTAL</h1>
+                <p><b>Student Academic Information System</b></p>
+            </header>
+        </td>
+    </tr>
+    <!-- NAVIGATION MENU -->
+    <tr height="40">
+        <td colspan="6" align="center" valign="middle">
+            <nav aria-label="Main Navigation">
+                <b>MENU:</b>
+                <a href="#home">Home</a> |
+                <a href="#courses">Courses</a> |
+                <a href="#notices">Notices</a> |
+                <a href="#feedback">Feedback</a> |
+                <a href="#contact">Contact</a>
+            </nav>
+            <a href="#mainContent">
+                Skip to Main Content
+            </a>
+        </td>
+    </tr>
+    <!-- MAIN CONTENT -->
+    <tr>
+
+<td colspan="6">
+            <main id="mainContent">
+                <!-- STUDENT DASHBOARD -->
+                <section id="home">
+                    <img
+                        src="https://www.chitkara.edu.in/wp-content/uploads/2025/01/cse-desk-2.jpg"
+                        width="150"
+                        height="150"
+                        align="right"
+                        alt="Computer science department workspace">
+                    <center><h2>Student Dashboard</h2></center>
+                    <p>
+                        Welcome, Student! Access your academic
+                        information and college updates here.
+                    </p>
+                    <p>
+                        <b>Academic Year:</b> 2026-2027
+                        
+                        <b>Semester:</b> First
+                        
+                        <b>Status:</b> Active
+                    </p>
+                    <button type="button"
+                        aria-label="View student dashboard">
+                        View Dashboard
+                    </button>
+                    <span id="dashboardMsg"
+                          role="status"
+                          aria-live="polite">
+                        Dashboard ready. Welcome to Student Dashboard.
+                    </span>
+                </section>
+                <!-- COURSE DETAILS -->
+                <section id="courses">
+                    <h2 align="center">COURSE DETAILS</h2>
+                    <table width="100%" border="1"
+                           cellpadding="6" cellspacing="0">
+                        <caption>
+                            Student First Semester Course Details
+                        </caption>
+                        <tr>
+                            <th scope="col">S.No.</th>
+                          
+  <th scope="col">Course Code</th>
+                            <th scope="col">Course Name</th>
+                            <th scope="col">Semester</th>
+                            <th scope="col">Credits</th>
+                            <th scope="col">Status</th>
+                        </tr>
+                        <tr>
+                            <td align="center">1</td>
+                            <td>26CSE0105</td>
+                            <td>Structured Programming Concepts</td>
+                            <td align="center">1st</td>
+                            <td align="center">4</td>
+                            <td align="center">Ongoing</td>
+                        </tr>
+                        <tr>
+                            <td align="center">2</td>
+                            <td>26CSE0107</td>
+                            <td>Fundamentals of Computer Science</td>
+                            <td align="center">1st</td>
+                            <td align="center">4</td>
+                            <td align="center">Ongoing</td>
+                        </tr>
+                        <tr>
+                            <td align="center">3</td>
+                            <td>MAT101</td>
+                            <td>Engineering Mathematics</td>
+                            <td align="center">1st</td>
+                            <td align="center">4</td>
+                            <td align="center">Ongoing</td>
+                        </tr>
+                        <tr>
+                            <td align="center">4</td>
+                            <td>RAI 01</td>
+                            <td>Rudiments of AI</td>
+                            <td align="center">1st</td>
+                            <td align="center">2</td>
+                            <td align="center">Ongoing</td>
+                        </tr>
+                        <tr>
+                            <td align="center">5</td>
+                            <td>COU 101</td>
+                            <td>Coursera</td>
+                            <td align="center">1st</td>
+                            <td align="center">2</td>
+           
+                 <td align="center">Finished</td>
+                        </tr>
+                    </table>
+                </section>
+                <!-- FEEDBACK AND CONTACT -->
+                <table width="100%" border="1"
+                       cellpadding="6" cellspacing="0">
+                    <tr>
+                        <!-- FEEDBACK FORM -->
+                        <td width="50%" valign="top">
+                            <section id="feedback">
+                                <h2>Student Feedback Form</h2>
+                                <form action="#" method="post">
+                                    <fieldset>
+                                        <legend>
+                                            Submit Your Feedback
+                                        </legend>
+
+                                        <label for="studentName">
+                                            Student Name:
+                                        </label>
+                                        <br>
+                                        <input type="text"
+                                            id="studentName"
+                                            name="studentName"
+                                            placeholder="Enter your name"
+                                            required>
+                                        <br><br>
+                                        <label for="email">
+                                            Email Address:
+                                        </label>
+                                        <br>
+                                        <input type="email"
+                                            id="email"
+                                            name="email"
+                                            placeholder="Enter your email"
+                                            required>
+                                        <br><br>
+                                        <label for="course">
+                                            Select Course:
+                                        </label>
+                                        <br>
+                                        <select id="course"
+                                            name="course" required>
+                                         
+   <option value="">
+                                                Select course
+                                            </option>
+                                            <option value="programming">
+                                                Programming
+                                            </option>
+                                            <option value="computer-science">
+                                                Computer Science
+                                            </option>
+                                            <option value="mathematics">
+                                                Mathematics
+                                            </option>
+                                        </select>
+                                        <br><br>
+                                        <label for="comments">
+                                            Your Feedback:
+                                        </label>
+                                        <br>
+                                        <textarea id="comments"
+                                            name="comments"
+                                            rows="2" cols="28"
+                                            placeholder="Write your feedback"
+                                            required></textarea>
+                                        <br><br>
+                                        <input type="submit">
+                                            Submit Feedback
+                                        <input type="reset">
+                                            Clear Form
+                                
+                                    </fieldset>
+                                </form>
+                                <p id="feedbackMsg"
+                                   role="status"
+                                   aria-live="polite">
+                                    Feedback status: Waiting for submission.
+                                </p>
+                            </section>
+                        </td>
+                        <!-- CONTACT INFORMATION -->
+                        <td width="50%" valign="top">
+                            <section id="contact">
+                                <h2>Contact Information</h2>
+                                <p>
+                                    <b>Department:</b>
+                            
+        College Administration
+                                </p>
+                                <p>
+                                    <b>Email:</b>
+                                    shivam0314.becse26@chitkara.edu.in
+                                </p>
+                                <p>
+                                    <b>Contact Number:</b>
+                                    +91 81460 60693
+                                </p>
+                                <p>
+                                    <b>Emergency Number:</b>
+                                    +91 81460 60693
+                                </p>
+                                <p>
+                                    <b>Office:</b>
+                                    Student Support Centre
+                                </p>
+                                <p>
+                                    <b>
+                                        Office Hours:
+                                    </b>
+                                    Everyday From 09:00 AM-05:00 PM
+                                </p>
+                                <h3>Student Support</h3>
+                                <p>For any query regarding anything, you can freely Contact the administration department for academic assistance anytime. </p>
+                                <button type="button"
+                                    aria-label="Contact student support">
+                                    Contact Support
+                                </button>
+                                <p id="contactMsg"
+                                   role="status"
+                                   aria-live="polite">
+                                </p>
+                            </section>
+                        </td>
+                    </tr>
+                </table>
+            </main>
+        </td>
+    </tr>        </td>
+    </tr>
+</table></body></html>

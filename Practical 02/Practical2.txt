@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 2: Personal Profile Webpage
+
+AIM
+Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+DESCRIPTION
+A basic HTML5 personal profile webpage for Shivam Garg featuring document structure, headings, paragraphs, text formatting tags (bold, italic, underline, strong, mark), comments, profile images, and external hyperlinks.
+
+SOURCE FILE
+Practical2.html

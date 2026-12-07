@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 16: Department Notice Board with Pseudo-Classes & Pseudo-Elements
+
+AIM
+Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-elements ::before and ::after to insert decorative or functional content without modifying HTML.
+
+DESCRIPTION
+A Department Notice Board & Study Hub webpage using CSS pseudo-classes (:hover, :nth-child) and pseudo-elements (::before, ::after, ::first-letter) to inject NEW badges, [Verified] tags, arrows, quotes, and decorative bars without modifying HTML.
+
+SOURCE FILE
+Practical16.html

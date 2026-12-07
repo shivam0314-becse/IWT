@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Food Menu</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            padding: 12px;
+            background-color: #fff4e6;
+            font-family: Arial;
+        }
+        .page {
+            width: 100%;
+            min-height: 1050px;
+            background-color: white;
+            padding: 15px;
+            margin-bottom: 20px;
+            border: 2px solid #d97706;
+        }
+        header {
+            background-color: #a83216;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-bottom: 15px;
+        }
+        header h1 {
+            margin: 5px;
+        }
+        .subtitle {
+            font-size: 16px;
+        }
+        h2 {
+            color: #a83216;
+            text-align: center;
+            margin: 15px;
+        }
+        .food-container {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: stretch;
+            gap: 15px;
+        }
+        .food-card {
+            background-color: #fff0db;
+            border: 2px solid #e5a04b;
+            width: 31%;
+            min-height: 220px;
+            padding: 12px;
+            text-align: center;
+            flex-grow: 1;
+        }
+        .food-card img {
+            width: 100%;
+            height: 115px;
+            object-fit: cover;
+        }
+        .food-card h3 {
+            color: #8b2e13;
+            margin: 8px;
+        }
+        .food-card p {
+            font-size: 14px;
+            margin: 7px;
+        }
+        .price {
+            color: green;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .special {
+            background-color: #ffe0b2;
+            border: 2px dashed #a83216;
+            padding: 18px;
+            text-align: center;
+            margin-top: 20px;
+        }
+        footer {
+            background-color: #a83216;
+            color: white;
+            text-align: center;   
+        }
+    </style>
+</head>
+<body>
+<!-- PAGE 1 -->
+<div class="page page-break">
+    <header>
+        <h1>FOOD PARADISE</h1>
+        <p class="subtitle">Delicious Food | Fresh Taste | Best Quality</p>
+        <p>Welcome to Our Restaurant</p>
+    </header>
+    <h2>STARTERS</h2>
+    <div class="food-container">
+        <div class="food-card">
+            <img src="https://www.curryit.in/cdn/shop/articles/Sweet_Corn_Soup_Recipe_-_Fun_FOOD_Frolic.jpg?v=1765206947"
+                 alt="Vegetable Soup">
+            <h3>Veg Soup</h3>
+            <p>Fresh and healthy vegetable soup.</p>
+            <div class="price">₹80</div>
+        </div>
+        <div class="food-card">
+            <img src="https://d1mxd7n691o8sz.cloudfront.net/static/recipe/recipe/2023-12/Vegetable-Spring-Rolls-2-1-906001560ca545c8bc72baf473f230b4_thumbnail_170.jpeg"
+                 alt="Spring Rolls">
+            <h3>Spring Roll</h3>
+            <p>Crispy rolls filled with vegetables.</p>
+            <div class="price">₹120</div>
+        </div>
+        <div class="food-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPOQZ9oc6xSj8A3msKECm3JX6EIVvHSSV9hDGFiFGUTCVnAWs3qCI1IEc&s=10"
+                 alt="Paneer Tikka">
+            <h3>Paneer Tikka</h3>
+            <p>Grilled paneer with tasty spices.</p>
+            <div class="price">₹180</div>
+        </div>
+        <div class="food-card">
+            <img src="https://www.recipetineats.com/tachyon/2022/09/Crispy-Fries_8.jpg"
+       
+          alt="French Fries">
+            <h3>French Fries</h3>
+            <p>Hot and crispy potato fries.</p>
+            <div class="price">₹100</div>
+        </div>
+        <div class="food-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1oWqgEx64JI_Vu3SK4eti0h16LwgjjJ3ZFi84cYsLokQ9224OeFVGtaY&s=10"
+                 alt="Chilli Potato">
+            <h3>Chilli Potato</h3>
+            <p>Spicy and crunchy potato bites.</p>
+            <div class="price">₹130</div>
+        </div>
+        <div class="food-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH1rIj_Acm9BYfIcIH9UzaRTgcT9C_iaIQvcowjipNRobTnU2UFFsvurQ&s=10"
+                 alt="Garlic Bread">
+            <h3>Garlic Bread</h3>
+            <p>Toasted bread with garlic and butter.</p>
+            <div class="price">₹90</div>
+        </div>
+    </div>
+    <div class="special">
+        <h2>OUR SPECIAL OFFER</h2>
+        <p>Enjoy delicious starters at affordable prices!</p>
+        <p>Fresh Food | Great Taste | Happy Customers</p>
+    </div>
+    <footer>
+        <h3>FOOD PARADISE</h3>
+        <p>Page 1 - Starters Menu</p>
+        <p>Fresh Food, Happy Customers!</p>
+    </footer>
+</div>
+<!-- PAGE 2 -->
+<div class="page">
+    <header>
+        <h1>FOOD PARADISE</h1>
+        <p class="subtitle">Taste That Makes You Happy!</p>
+        <p>Explore Our Main Course and Breads</p>
+    </header>
+    <h2>MAIN COURSE</h2>
+    <div class="food-container">
+      
+  <div class="food-card">
+            <img src="https://shwetainthekitchen.com/wp-content/uploads/2024/04/shahi-paneer.jpg"
+                 alt="Shahi Paneer">
+            <h3>Shahi Paneer</h3>
+            <p>Paneer cooked in rich creamy gravy.</p>
+            <div class="price">₹220</div>
+        </div>
+        <div class="food-card">
+            <img src="https://www.funfoodfrolic.com/wp-content/uploads/2023/04/Dal-Makhani-Blog-500x500.jpg"
+                 alt="Dal Makhani">
+            <h3>Dal Makhani</h3>
+            <p>Traditional creamy black lentils.</p>
+            <div class="price">₹180</div>
+        </div>
+        <div class="food-card">
+            <img src="https://www.indianveggiedelight.com/wp-content/uploads/2020/04/veg-biryani-instant-pot.jpg"
+                 alt="Veg Biryani">
+            <h3>Veg Biryani</h3>
+            <p>Delicious rice with fresh vegetables.</p>
+            <div class="price">₹160</div>
+        </div>
+    </div>
+    <h2>INDIAN BREADS</h2>
+    <div class="food-container">
+        <div class="food-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS4hn9VrI2X3BTcDQy_K6Tpok2ZfBdBv5s9-HkTbY6Q2MxLlT9_p1mcNc&s=10"
+                 alt="Butter Naan">
+            <h3>Butter Naan</h3>
+            <p>Soft naan topped with fresh butter.</p>
+            <div class="price">₹50</div>
+        </div>
+        <div class="food-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT91z4_iStd-_KUIIGlw1VUmOAaetAhH-AjtUpEoIPl7nOvmjn5isFP2Vis&s=10"
+                 alt="Tandoori Roti">
+            <h3>Tandoori Roti</h3>
+            <p>Traditional crispy tandoori roti.</p>
+            <div class="price">₹25</div>
+        </div>
+     
+   <div class="food-card">
+            <img src="https://cookingfromheart.com/wp-content/uploads/2020/09/Aloo-Paratha-4.jpg"
+                 alt="Aloo Paratha">
+            <h3>Aloo Paratha</h3>
+            <p>Stuffed paratha served with curd and butter.</p>
+            <div class="price">₹70</div>
+        </div>
+    </div>
+    <div class="special">
+        <h2>COMBO SPECIAL</h2>
+        <p>Enjoy Shahi Paneer, Dal Makhani, 2 Butter Naan
+        and Veg Biryani in one special combo.</p>
+        <h3>Special Price: ₹299</h3>
+    </div>
+    <footer>
+        <h3>THANK YOU FOR VISITING!</h3>
+    </footer>
+</div>
+</body>
+</html>

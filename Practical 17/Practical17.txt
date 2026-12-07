@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 17: CSS Transforms, Transitions & Keyframe Animations
+
+AIM
+Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+DESCRIPTION
+A CSS3 Motion Lab showcase featuring @keyframes animations (pulseGlow, floatBadge), smooth hover transitions, and 2D CSS transforms (translateY, scale, rotate, skewX) applied to badges, cards, icons, and buttons.
+
+SOURCE FILE
+Practical17.html

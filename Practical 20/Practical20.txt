@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 20: Debugged & W3C Validated College Website
+
+AIM
+A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+DESCRIPTION
+A corrected and W3C-validated Chitkara University CSE webpage where broken links, unclosed tags, missing alt attributes, and invalid CSS alignment properties were identified via Browser DevTools and fixed using Flexbox.
+
+SOURCE FILE
+Practical20.html

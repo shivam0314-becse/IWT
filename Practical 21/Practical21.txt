@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 21: Optimized & Cross-Browser College Event Webpage
+
+AIM
+A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+DESCRIPTION
+An Annual Tech Fest 2026 webpage tested across Chrome, Firefox, Edge, and Safari, optimized with lazy-loaded responsive images (loading='lazy'), object-fit: contain, viewport scaling, and preload='metadata' on audio and video.
+
+SOURCE FILE
+Practical21.html

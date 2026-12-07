@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 1: Client-Server Architecture and HTTP Observation
+
+AIM
+Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
+
+DESCRIPTION
+Explains Client-Server architecture, its core components (Client, Server, Network, Middleware, Database, UI, Application Logic), 1-tier to N-tier models, and how to observe HTTP requests and responses using Browser Developer Tools.
+
+SOURCE FILE
+Practical1.html

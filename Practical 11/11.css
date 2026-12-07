@@ -1,0 +1,62 @@
+/* BODY SELECTOR */
+body {
+    background-color: #f0f4f8;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    margin: 0;
+    color: #333333;
+}
+/* NAVIGATION SELECTOR */
+nav {
+    background-color: #263b65;
+    padding: 12px;
+    text-align: center;
+}
+/* NAVIGATION HOVER */
+nav a:hover {
+    background-color: #405d91;
+}
+/* MAIN CONTENT */
+main {
+    width: 95%;
+    margin: 15px auto;
+}
+/* SECTION SELECTOR */
+section {
+    background-color: white;
+    margin-bottom: 15px;
+    padding: 12px;
+    border: 1px solid #cccccc;
+
+    border-radius: 8px;
+}
+/* PARAGRAPH SELECTOR */
+p {
+    line-height: 1.5;
+    letter-spacing: 0.3px;
+}
+/* TABLE SELECTOR */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+/* TABLE CELLS */
+th, td {
+    border: 1px solid #777777;
+    padding: 9px;
+    text-align: center;
+}
+/* TABLE HEADING */
+th {
+    background-color: #263b65;
+    color: white;
+}
+/* FOOTER SELECTOR */
+footer {
+    background-color: #263b65;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+}

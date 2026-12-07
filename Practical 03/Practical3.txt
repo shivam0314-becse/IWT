@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 3: Department Webpage Using Semantic HTML5
+
+AIM
+Build a department webpage using semantic HTML5 elements such as <header>,<nav>,<section>,<article>,<aside>and<footer> .
+
+DESCRIPTION
+A Department of Library webpage built using semantic HTML5 elements including <header>, <nav>, <section>, and <aside>, organized with navigation links, services, facilities, rules, notices, and contact details.
+
+SOURCE FILE
+Practical3.html

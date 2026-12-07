@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 7: Validated Student Registration Form
+
+AIM
+Enhance the student registration form by implementing HTML5 validations using required , pattern, min, max , minlength, maxlength, email and other appropriate attributes.
+
+DESCRIPTION
+An enhanced student registration portal implementing native HTML5 form validations using required, pattern, minlength, maxlength, max, email, and tel attributes with helpful validation titles.
+
+SOURCE FILE
+Practical7.html

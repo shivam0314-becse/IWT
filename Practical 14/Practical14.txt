@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 14: Responsive Food Menu Using CSS Flexbox
+
+AIM
+Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+DESCRIPTION
+A FOOD PARADISE responsive restaurant menu (Starters, Main Course, Indian Breads, and Combo Specials) using CSS Flexbox properties including display: flex, flex-direction, flex-wrap, justify-content, align-items, gap, and flex-grow.
+
+SOURCE FILE
+Practical14.html

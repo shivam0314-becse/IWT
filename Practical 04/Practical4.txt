@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 4: Course Information Webpage
+
+AIM
+Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+DESCRIPTION
+A Department of Computer Science course information webpage featuring navigation links, unordered and nested lists of courses offered, an ordered syllabus guide, HTML tables, images, and external learning resource hyperlinks.
+
+SOURCE FILE
+Practical4.html

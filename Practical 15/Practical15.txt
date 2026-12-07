@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 15: Responsive News Portal with Media Queries
+
+AIM
+A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+DESCRIPTION
+Chitkara Campus Daily—a responsive news portal using viewport units (vw, vh), relative units (rem), CSS Grid, and tablet (max-width: 992px) and mobile (max-width: 600px) media query breakpoints.
+
+SOURCE FILE
+Practical15.html

@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 24: Complete Responsive Portfolio Mini Project
+
+AIM
+Develop and deploy a complete responsive website integrating HTML5, CSS3, and Bootstrap with accessibility, optimization, and GitHub Pages deployment.
+
+DESCRIPTION
+A complete responsive portfolio website for Shivam Garg integrating semantic HTML5, custom CSS3 hover transitions and pills, Bootstrap 5 responsive grid and navbar, accessibility landmarks, and GitHub Pages deployment.
+
+SOURCE FILE
+Practical24.html

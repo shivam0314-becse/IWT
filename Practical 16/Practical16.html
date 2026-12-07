@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Pseudo-Classes &amp; Pseudo-Elements</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f1f5f9; padding: 28px; color: #1e293b; }
+    .wrapper { max-width: 880px; margin: auto; background: #fff; border-radius: 14px; padding: 28px; }
+    h1 { text-align: center; color: #1e3a8a; }
+    h1::after { content: ""; display: block; width: 90px; height: 4px; background: #f59e0b; margin: 10px auto; }
+    .lead::first-letter { font-size: 1.8rem; font-weight: bold; color: #1e3a8a; }
+    .notice-list { list-style: none; padding: 0; }
+    .notice-list li { padding: 14px 18px; margin-bottom: 10px; border-radius: 8px; border: 1px solid #cbd5e1; }
+    .notice-list li:nth-child(even) { background: #eff6ff; }
+    .notice-list li:hover { border-color: #1e3a8a; transform: translateX(4px); }
+    .notice-list li::before { content: "NEW"; background: #dc2626; color: #fff; font-size: 0.72rem; padding: 3px 7px; border-radius: 4px; margin-right: 10px; }
+    .notice-list li::after { content: " [Verified]"; color: #15803d; font-weight: 600; float: right; }
+    .resource-links a { display: inline-block; padding: 10px 18px; background: #1e3a8a; color: #fff; text-decoration: none; border-radius: 8px; margin-right: 10px; }
+    .resource-links a:hover { background: #2563eb; }
+    .resource-links a::after { content: " ↗"; }
+    .quote-box { background: #fefce8; border-left: 4px solid #eab308; padding: 16px; font-style: italic; margin: 20px 0; }
+    .quote-box::before { content: "" "; font-size: 1.5rem; color: #ca8a04; }
+    .quote-box::after { content: " ""; font-size: 1.5rem; color: #ca8a04; }
+    .footer::before, .footer::after { content: " ★ "; color: #f59e0b; }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <h1>Department Notice Board &amp; Study Hub</h1>
+    <p class="lead">Welcome to the Computer Science notice portal. Badges, arrows, quotes, and stars are inserted purely via CSS ::before and ::after.</p>
+    <ul class="notice-list">
+      <li>IWT Practical File Submission scheduled for Batch-2026 (Group 11)</li>
+      <li>HTML5 &amp; CSS3 Workshop materials uploaded to Student Portal</li>
+      <li>GitHub Pages Deployment Lab guidelines released by CSE Dept.</li>
+      <li>First Semester Internal Viva timetable published on notice board</li>
+    </ul>
+    <div class="resource-links">
+      <a href="https://developer.mozilla.org">MDN CSS Docs</a>
+      <a href="https://www.w3schools.com">W3Schools Reference</a>
+      <a href="https://www.chitkara.edu.in">Chitkara Portal</a>
+    </div>
+    <div class="quote-box">Clean CSS separates presentation from structure using pseudo-elements.</div>
+    <div class="footer">Created by Shivam Garg | Roll No. 2610990314 | shivam0314.becse26@chitkara.edu.in</div>
+  </div>
+</body>
+</html>

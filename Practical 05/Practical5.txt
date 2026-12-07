@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 5: College Event Webpage with Multimedia
+
+AIM
+Create a college event webpage incorporating images, audio and video using appropriate HTML 5 elements and attributes.
+
+DESCRIPTION
+An Annual College Fest 2026 webpage incorporating an event banner image, navigation links, event schedule lists, embedded HTML5 <audio> and <video> players with controls, and registration contact details.
+
+SOURCE FILE
+Practical5.html

@@ -1,0 +1,11 @@
+INTERNET AND WEB TECHNOLOGIES (IWT)
+PRACTICAL 6: Online Student Registration Portal Form
+
+AIM
+A college wants to collect student information through an online registration portal, Create an HTML 5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+DESCRIPTION
+A Chitkara University Online Student Registration Portal featuring an HTML5 form with text fields, email, phone, date, password, radio buttons, checkboxes, dropdown lists, textarea, fieldsets, and submit/reset buttons.
+
+SOURCE FILE
+Practical6.html

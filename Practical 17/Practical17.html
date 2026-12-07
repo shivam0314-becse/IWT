@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Transforms, Transitions &amp; Animations</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #0f172a; color: #f8fafc; padding: 28px; }
+    @keyframes pulseGlow {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(56,189,248,0.6); }
+      50% { box-shadow: 0 0 22px 6px rgba(56,189,248,0.35); }
+    }
+    @keyframes floatBadge {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+    .badge { display: inline-block; background: #f59e0b; color: #0f172a; padding: 5px 14px; border-radius: 20px; animation: floatBadge 2.5s infinite ease-in-out; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; max-width: 920px; margin: 24px auto; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 14px; padding: 22px; text-align: center; transition: transform 0.35s ease, box-shadow 0.35s ease; }
+    .card:hover { transform: translateY(-8px) scale(1.04); box-shadow: 0 12px 24px rgba(56,189,248,0.25); }
+    .icon-box { width: 80px; height: 80px; margin: 0 auto 14px; border-radius: 14px; background: #0284c7; display: flex; align-items: center; justify-content: center; transition: transform 0.4s ease; }
+    .card:hover .icon-box { transform: rotate(12deg) skewX(-6deg); }
+    .btn { padding: 12px 24px; border: none; border-radius: 8px; color: #fff; background: #0284c7; cursor: pointer; transition: transform 0.3s ease, background 0.3s ease; animation: pulseGlow 2s infinite; }
+    .btn:hover { transform: translateY(-3px) scale(1.05); background: #16a34a; }
+  </style>
+</head>
+<body>
+  <header style="text-align:center;">
+    <span class="badge">CSS3 MOTION LAB</span>
+    <h1>Transforms, Transitions &amp; Keyframe Animations</h1>
+  </header>
+  <section class="grid">
+    <div class="card"><div class="icon-box">2D</div><h3>Scale &amp; Lift</h3><p>Uses transform: scale() and smooth CSS transitions.</p></div>
+    <div class="card"><div class="icon-box">360°</div><h3>Rotate Transform</h3><p>Rotates icons cleanly on hover interaction.</p></div>
+    <div class="card"><div class="icon-box">CSS</div><h3>Skew &amp; Slide</h3><p>Combines skewX() with background transitions.</p></div>
+  </section>
+  <div style="text-align:center;"><button class="btn">Interactive Animated Button</button></div>
+  <footer style="text-align:center;margin-top:24px;">Shivam Garg (2610990314) | shivam0314.becse26@chitkara.edu.in</footer>
+</body>
+</html>
